@@ -1,8 +1,10 @@
 ### Lab 1: Image as a 2D Signal
 ## 0. Loading and Inspecting an Image
-First, I loaded an image in MATLAB and displayed it. Then I converted the RGB image into a grayscale image. I also checked the image size, data type and pixel value range.
+
 <img width="527" height="382" alt="image" src="https://github.com/user-attachments/assets/0cd77e55-c03b-4d53-8ad6-77abc7c44603" />
 <img width="571" height="390" alt="image" src="https://github.com/user-attachments/assets/0753ae51-8734-4a07-a744-60c98979bb2b" />
+
+First, I loaded an image in MATLAB and displayed it. Then I converted the RGB image into a grayscale image. I also checked the image size, data type and pixel value range.
 
 
 
