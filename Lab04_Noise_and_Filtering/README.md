@@ -2,9 +2,11 @@
 
 ## 1. Add Different Noise Types
 
+<img width="587" height="247" alt="image" src="https://github.com/user-attachments/assets/b7ffeb5e-5497-4307-9501-0ccd5d92220a" />
+
+
 I added Gaussian noise and salt-and-pepper noise to the original image using MATLAB. I noticed that Gaussian noise creates random brightness variations, while salt-and-pepper noise creates random black and white pixels.
 
-![Noise Types](screenshots/lab4_section1.png)
 
 ## 2. Compute Image Quality Metrics
 
@@ -19,21 +21,17 @@ Salt-and-pepper noise produced a higher MSE and lower SNR than Gaussian noise. T
 
 ## 3. Linear Filtering
 
-<img width="570" height="237" alt="image" src="https://github.com/user-attachments/assets/859529cf-03dc-49ae-a6f2-161dd3d32b92" />
-
-
 I applied mean and Gaussian filters to both noisy images. These filters reduced noise by averaging neighbouring pixel values. However, linear filtering can also make image details and edges less sharp.
 
 ## 4. Non-linear Filtering (Median)
 
+<img width="570" height="247" alt="image" src="https://github.com/user-attachments/assets/fd05ad6d-84ec-42e5-ac49-7354a30e405c" />
+
+
 I applied a 3x3 median filter to both noisy images. I noticed that the median filter was particularly effective at removing salt-and-pepper noise.
 
-![Filtering Comparison](screenshots/lab4_section2.png)
 
 ## 5. Compare Metrics After Filtering
-
-<img width="542" height="267" alt="image" src="https://github.com/user-attachments/assets/673a0b38-952b-4cf7-89d8-64193d3e3c9b" />
-
 
 I calculated the MSE after applying the three filters.
 
